@@ -567,13 +567,6 @@ const USERS = [{
   "t": [],
   "pw": "gdteam26"
 }, {
-  "n": "Kaleb Anderson",
-  "c": "Adobe National Golf Club",
-  "r": "superintendent",
-  "w": [],
-  "t": [],
-  "pw": "yardage57"
-}, {
   "n": "Tyler Anderson",
   "c": "Falcon Valley Golf Course",
   "r": "superintendent",
@@ -1381,7 +1374,7 @@ const MTIMES = ["8:10 AM", "8:30 AM", "8:50 AM", "9:10 AM", "9:30 AM", "10:00 AM
 const BLUE = "#01367B";
 const LBLUE = "#C9E5F2";
 const DBLUE = "#00154D";
-const APP_VERSION = "2026.11.30.1";
+const APP_VERSION = "2026.11.30.2";
 const HEADSHOTS = {
   "Tyler Anderson": "tyler-anderson.jpg",
   "Pete Bachman": "pete-bachman.jpg",
@@ -2293,10 +2286,6 @@ const PROFILES = {
     "teams": "Michigan State University, Lions and Red Wings",
     "music": "Starship, Knee Deep in the Hoopla (cassette)",
     "movie": "Caddyshack"
-  },
-  "Kaleb Anderson": {
-    "title": "",
-    "city": "Fruita, Colo."
   }
 };
 const SPEAKERS = {
@@ -10194,7 +10183,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(
 // release triggers a fresh install + old caches get cleared.
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    const v = "2026.11.30.1";
+    const v = "2026.11.30.2";
     navigator.serviceWorker.register('sw.js?v=' + v, { scope: './' }).catch(() => {});
   });
 }
