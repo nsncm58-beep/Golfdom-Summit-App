@@ -1732,7 +1732,7 @@ const MTIMES = ["8:10 AM", "8:33 AM", "8:56 AM", "9:19 AM", "9:42 AM", "10:05 AM
 const BLUE = "#01367B";
 const LBLUE = "#C9E5F2";
 const DBLUE = "#00154D";
-const APP_VERSION = "2026.12.04.1";
+const APP_VERSION = "2026.12.04.2";
 const HEADSHOTS = {
   "Tyler Anderson": "tyler-anderson.jpg",
   "Pete Bachman": "pete-bachman.jpg",
@@ -7565,7 +7565,7 @@ const AppComponent = function App() {
           minWidth: 0,
           overflowWrap: "break-word"
         }
-      }, who.map(u => u.n).join(", ")), /*#__PURE__*/React.createElement(ChevronRight, {
+      }, who.every(u => String(ev.e).includes(u.n)) ? who.length === 1 ? "View profile" : "View profiles" : who.map(u => u.n).join(", ")), /*#__PURE__*/React.createElement(ChevronRight, {
         size: 13
       })), ev.l && !(ev.type === "meeting" && /Suite/i.test(ev.l)) && /*#__PURE__*/React.createElement("div", {
         style: {
@@ -10625,7 +10625,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(
 // release triggers a fresh install + old caches get cleared.
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    const v = "2026.12.04.1";
+    const v = "2026.12.04.2";
     navigator.serviceWorker.register('sw.js?v=' + v, { scope: './' }).catch(() => {});
   });
 }
