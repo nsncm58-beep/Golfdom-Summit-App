@@ -896,6 +896,13 @@ const USERS = [{
   "t": [["Sam Weber / Matt Shafer", "Suite 408"], ["John Reilly / Jason Zimmerman", "Suite 408"], ["John Canavan / Andrew Dooley", "Suite 408"], ["Damon Di Giorgio / Kenton Brunson / Will Farnsworth", "Suite 408"], ["Steve Shand / Kyle Gentry", "Suite 408"], ["Andrew Huffman / Tyler Anderson", "Suite 408"], ["Pete Bachman / Andy Magnasco", "Suite 408"], ["Jason Dutton / Patrick Bean", "Suite 408"], ["Dan Tully / Adam Wiles", "Suite 408"], ["Phillip Fischer / Casey Underwood", "Suite 408"], ["Nick Scheible / Nick White", "Suite 408"]],
   "pw": "hole93"
 }, {
+  "n": "Malin Westfall",
+  "c": "Exacto",
+  "r": "partner",
+  "w": [["Joseph Buoni / Rafael Barajas", "Suite 408"], ["Ryan Richardson / Zac Cummings", "Suite 408"], ["Jim Colo / Steve Sarro", "Suite 408"], ["Kyle Wiebenga / Terry Negen", "Suite 408"], ["Rick Mooney / Mike Nelson", "Suite 408"], ["Shawn Emerson / Jed Fedor", "Suite 408"], ["Jeff Johnson / Stewart Naugler", "Suite 408"], ["John Pustai / Wayne Lagasse / Josh Lennie", "Suite 408"], ["Jeff Markow / Chris Dalhamer", "Suite 408"]],
+  "t": [["Sam Weber / Matt Shafer", "Suite 408"], ["John Reilly / Jason Zimmerman", "Suite 408"], ["John Canavan / Andrew Dooley", "Suite 408"], ["Damon Di Giorgio / Kenton Brunson / Will Farnsworth", "Suite 408"], ["Steve Shand / Kyle Gentry", "Suite 408"], ["Andrew Huffman / Tyler Anderson", "Suite 408"], ["Pete Bachman / Andy Magnasco", "Suite 408"], ["Jason Dutton / Patrick Bean", "Suite 408"], ["Dan Tully / Adam Wiles", "Suite 408"], ["Phillip Fischer / Casey Underwood", "Suite 408"], ["Nick Scheible / Nick White", "Suite 408"]],
+  "pw": "draw51"
+}, {
   "n": "Ken Rost",
   "c": "Frost Inc.",
   "r": "partner",
@@ -1735,6 +1742,9 @@ const REG_PREFILL = {
   "jason-zimmerman": {
     "golf": true,
     "clubs": "bring"
+  },
+  "malin-westfall": {
+    "golf": false
   }
 };
 const PARTNER_HEADSHOTS = {};
@@ -1746,7 +1756,7 @@ const MTIMES = ["8:10 AM", "8:33 AM", "8:56 AM", "9:19 AM", "9:42 AM", "10:05 AM
 const BLUE = "#01367B";
 const LBLUE = "#C9E5F2";
 const DBLUE = "#00154D";
-const APP_VERSION = "2026.12.07.8";
+const APP_VERSION = "2026.12.09.1";
 const HEADSHOTS = {
   "Tyler Anderson": "tyler-anderson.jpg",
   "Pete Bachman": "pete-bachman.jpg",
@@ -1829,6 +1839,11 @@ const PARTNER_REPS = {
     "t": "Scientific Advisor",
     "e": "glenobear@gmail.com",
     "p": "920-287-8117"
+  }, {
+    "n": "Malin Westfall",
+    "t": "Chief Commercial Officer",
+    "e": "mwestfall@exactoinc.com",
+    "p": "919-815-1393"
   }],
   "Frost Inc.": [{
     "n": "Ken Rost",
@@ -11061,7 +11076,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(
 // release triggers a fresh install + old caches get cleared.
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    const v = "2026.12.07.8";
+    const v = "2026.12.09.1";
     navigator.serviceWorker.register('sw.js?v=' + v, { scope: './' }).catch(() => {});
   });
 }
